@@ -1,0 +1,7 @@
+{
+  "name": "RotaSegura - Gestão de Frota",
+  "description": "Sistema completo de controle de frota, checklist veicular e gestão de motoristas com alertas de manutenção e CNH.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
